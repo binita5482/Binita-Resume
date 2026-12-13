@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(rgb(159, 193, 187), rgb(130, 160, 155));
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-size: 1.2rem;
+}
+
+h1 {
+  text-align: center;
+  margin: 10px 0;
+  display: block;
+}
+
+h2 {
+  text-decoration: underline;
+  color: rgb(130, 95, 95);
+}
+
+ul {
+  margin-left: 30px;
+}
+
+ul li {
+  padding: 5px;
+}
+
+.group-1 {
+  margin-left: 12%;
+  padding: 10px;
+  width: 100%;
+}
+
+.heading .personal-info {
+  margin: 5px;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.links {
+  margin: 30px;
+}
+
+.heading a {
+  text-decoration: none;
+  border: 2px solid rgb(55, 62, 55);
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-radius: 5px;
+  margin: 10px;
+  padding: 5px;
+  color: rgb(17, 12, 12);
+}
+
+.heading a:hover {
+  background-color: rgb(113, 156, 156);
+}
+
+img {
+  width: 12px;
+}
+
+.about {
+  width: 500px;
+  margin: 30px 10px;
+}
+
+.tools {
+  margin: 10px;
+}
+
+.projects span {
+  display: flex;
+  padding: 5px;
+}
+
+.projects p {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+.projects a {
+  color: rgb(21, 51, 86);
+  font-weight: bold;
+}
+
+.projects a:hover {
+  color: rgb(57, 15, 68)
+}
+
+.Education {
+  margin: 10px;
+}
+
+.group-2 {
+  margin-left: 18%;
+  padding: 20px;
+}
+
+.technical-skills {
+  margin: 20px;
+}
+
+.other-skills {
+  margin: 20px;
+}
+
+.tools {
+  margin: 20px;
+}
+
+@media(max-width: 700px) {
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 1.2rem;
+    margin: 3px;
+  }
+  h2{
+    margin: 5px;
+  }
+  .group-1 {
+    margin: 2px;
+    padding: 5px;
+  }
+  .heading .personal-info {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+  }    
+  .links a {
+    font-size: 12px;
+    margin: 2px;
+  }
+  .about {  
+    width: 95%;
+    margin: 10px 2px;
+    text-align: justify;
+  }
+  .projects {
+    width: 100%;
+  }
+
+  .projects span{
+    flex-direction: column;
+  }
+  .Education {
+    font-size: 12px;
+    margin: 4px;
+  }
+  .group-2 {
+    width: 100%;
+    margin: 2px;
+    padding: 0;
+  }
+  .technical-skills {
+  margin: 5px;
+  }
+  .other-skills {
+    margin: 5px;
+  }
+  .tools{
+  margin: 5px;
+  }
+ 
+}
